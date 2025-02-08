@@ -4,6 +4,8 @@ Welcome to the Quikvote status report page!
 
 Each week will have it's own status report file in this table.
 
+[CS 428 Wiki page](https://github.com/cs428TAs/w2025/wiki/Quikvote)
+
 ## Instructions
 
 - Feel free to update your billable hours on your own, or report them to Austin Hillyard or the team at large.
